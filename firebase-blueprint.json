@@ -1,0 +1,20 @@
+{
+  "collections": {
+    "replies": {
+      "features": {
+        "is_public": true
+      },
+      "schema": {
+        "author": {
+          "type": "string"
+        },
+        "content": {
+          "type": "string"
+        },
+        "timestamp": {
+          "type": "timestamp"
+        }
+      }
+    }
+  }
+}

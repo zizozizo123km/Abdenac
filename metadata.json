@@ -1,0 +1,6 @@
+{
+  "name": "رسالة حب إلى نيرة",
+  "description": "موقع رومانسي خاص يعبر عن مشاعر ناصر تجاه نيرة، يحتوي على رسالة حب، موسيقى هادئة، وخانة للتعليقات.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
